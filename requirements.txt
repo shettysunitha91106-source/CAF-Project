@@ -1,0 +1,184 @@
+# ==============================================================================
+# PromptForge — Dependency Requirements
+# ==============================================================================
+#
+# This is a Node.js / Bun project using Next.js 16 with App Router.
+# Install all dependencies with:
+#   npm install
+#   OR
+#   bun install
+#
+# Package versions are locked in package.json / bun.lock.
+# This file serves as a human-readable reference of all project dependencies.
+#
+# ==============================================================================
+
+# ==============================================================================
+# CORE FRAMEWORK
+# ==============================================================================
+# The foundational stack — Next.js 16, React 19, TypeScript 5
+next@^16.1.1                          # React framework with App Router, SSR, API routes
+react@^19.0.0                         # UI library with hooks, concurrent rendering
+react-dom@^19.0.0                     # DOM rendering for React
+typescript@^5                         # Static type checking, ES2017 target
+
+# ==============================================================================
+# STYLING & CSS
+# ==============================================================================
+# Tailwind CSS 4 + utility libraries for styling the UI
+tailwindcss@^4                        # Utility-first CSS framework (v4)
+@tailwindcss/postcss@^4               # PostCSS integration for Tailwind CSS v4
+tw-animate-css@^1.3.5                 # CSS animation utilities
+tailwindcss-animate@^1.0.7            # Tailwind plugin for enter/exit animations
+class-variance-authority@^0.7.1       # Component variant styling (cva)
+clsx@^2.1.1                           # Conditional className utility
+tailwind-merge@^3.3.1                 # Intelligent Tailwind class merging (cn)
+
+# ==============================================================================
+# SHADCN/UI — RADIX UI PRIMITIVES
+# ==============================================================================
+# Accessible, unstyled UI primitives that power shadcn/ui components
+@radix-ui/react-accordion@^1.2.11     # Collapsible accordion sections
+@radix-ui/react-alert-dialog@^1.1.14  # Modal alert dialogs with confirmation
+@radix-ui/react-aspect-ratio@^1.1.7   # Maintains aspect ratio for media
+@radix-ui/react-avatar@^1.1.10        # User avatar display
+@radix-ui/react-checkbox@^1.3.2       # Checkbox input control
+@radix-ui/react-collapsible@^1.1.11   # Collapsible content sections
+@radix-ui/react-context-menu@^2.2.15  # Right-click context menus
+@radix-ui/react-dialog@^1.1.14        # Modal dialog windows
+@radix-ui/react-dropdown-menu@^2.1.15 # Dropdown menu with sub-items
+@radix-ui/react-hover-card@^1.1.14    # Hover-triggered card popover
+@radix-ui/react-label@^2.1.7          # Accessible form labels
+@radix-ui/react-menubar@^1.1.15       # Horizontal menu bar
+@radix-ui/react-navigation-menu@^1.2.13 # Navigation menu with links
+@radix-ui/react-popover@^1.1.14       # Positioned popover content
+@radix-ui/react-progress@^1.1.7       # Progress bar indicator
+@radix-ui/react-radio-group@^1.3.7    # Radio button group selection
+@radix-ui/react-scroll-area@^1.2.9    # Custom scrollable area (used in Preview)
+@radix-ui/react-select@^2.2.5         # Select dropdown (used for Industry)
+@radix-ui/react-separator@^1.1.7      # Visual divider line
+@radix-ui/react-slider@^1.3.5         # Range slider (used for Formality)
+@radix-ui/react-slot@^1.2.3           # Polymorphic component rendering
+@radix-ui/react-switch@^1.2.5         # Toggle switch (used for Include Examples)
+@radix-ui/react-tabs@^1.1.12          # Tabbed interface
+@radix-ui/react-toast@^1.2.14         # Toast notification primitive
+@radix-ui/react-toggle@^1.1.9         # Toggle button
+@radix-ui/react-toggle-group@^1.1.10  # Group of toggle buttons
+@radix-ui/react-tooltip@^1.2.7        # Hover tooltip
+
+# ==============================================================================
+# DATABASE & ORM
+# ==============================================================================
+# Prisma ORM with SQLite for prompt persistence
+prisma@^6.11.1                        # Prisma CLI for schema management, migrations
+@prisma/client@^6.11.1                # Generated Prisma query client
+# SQLite (built-in)                    # File-based relational database (db/custom.db)
+
+# ==============================================================================
+# STATE MANAGEMENT
+# ==============================================================================
+zustand@^5.0.6                        # Lightweight, hook-based state management
+                                       # Used for: WizardState (16 fields, 7 actions)
+
+# ==============================================================================
+# AI INTEGRATION
+# ==============================================================================
+z-ai-web-dev-sdk@^0.0.17              # AI chat completion SDK (BACKEND ONLY)
+                                       # Used in: POST /api/generate route
+                                       # Model: chat.completions.create()
+                                       # Temperature: 0.7 for creative but focused output
+
+# ==============================================================================
+# ICONS
+# ==============================================================================
+lucide-react@^0.525.0                  # 1500+ SVG icon library
+                                       # Used icons: Sparkles, Building2, Brain,
+                                       # MessageSquare, FileOutput, Wand2, ChevronRight,
+                                       # ChevronLeft, Copy, Save, Download, RefreshCw,
+                                       # Star, Trash2, Sun, Moon, Zap, Shield, Lightbulb,
+                                       # Check, Loader2, Clock, Eye, Pencil
+
+# ==============================================================================
+# NOTIFICATIONS
+# ==============================================================================
+sonner@^2.0.6                          # Toast notification library (rich colors)
+                                       # Position: bottom-right
+                                       # Actions: success, error toasts
+
+# ==============================================================================
+# THEME
+# ==============================================================================
+next-themes@^0.4.6                     # Dark/light mode with system detection
+                                       # Config: attribute="class", defaultTheme="system"
+
+# ==============================================================================
+# FORMS & VALIDATION
+# ==============================================================================
+react-hook-form@^7.60.0                # Form state management library
+@hookform/resolvers@^5.1.1             # Validation resolver integration
+zod@^4.0.2                             # TypeScript-first schema validation
+
+# ==============================================================================
+# DATA FETCHING & TABLES
+# ==============================================================================
+@tanstack/react-query@^5.82.0          # Server state management, caching
+@tanstack/react-table@^8.21.3          # Headless table component
+
+# ==============================================================================
+# MARKDOWN & CODE
+# ==============================================================================
+react-markdown@^10.1.0                 # Render Markdown as React components
+react-syntax-highlighter@^15.6.1       # Syntax highlighting for code blocks
+@mdxeditor/editor@^3.39.1              # Rich text MDX editor
+
+# ==============================================================================
+# CHARTS & VISUALIZATION
+# ==============================================================================
+recharts@^2.15.4                       # Composable charting library
+
+# ==============================================================================
+# DATE & TIME
+# ==============================================================================
+date-fns@^4.1.0                        # Modern date utility library
+
+# ==============================================================================
+# DRAG & DROP
+# ==============================================================================
+@dnd-kit/core@^6.3.1                   # Drag and drop core primitives
+@dnd-kit/sortable@^10.0.0              # Sortable drag and drop utilities
+@dnd-kit/utilities@^3.2.2              # Shared DnD helper functions
+
+# ==============================================================================
+# ADDITIONAL UI UTILITIES
+# ==============================================================================
+cmdk@^1.1.1                            # Command palette component (Cmd+K)
+input-otp@^1.4.2                       # OTP code input component
+react-day-picker@^9.8.0                # Calendar date picker
+react-resizable-panels@^3.0.3          # Resizable panel layouts
+embla-carousel-react@^8.6.0            # Carousel/slider component
+vaul@^1.1.2                            # Drawer component (mobile)
+uuid@^11.1.1                           # UUID generation
+sharp@^0.34.3                          # Image processing & optimization
+framer-motion@^12.23.2                 # Animation library (installed, CSS animations used instead)
+next-auth@^4.24.11                     # Authentication library
+next-intl@^4.3.4                       # Internationalization (i18n)
+@reactuses/core@^6.0.5                 # Collection of React hooks
+
+# ==============================================================================
+# DEV DEPENDENCIES
+# ==============================================================================
+eslint@^9                              # JavaScript/TypeScript linter
+eslint-config-next@^16.1.1             # Next.js specific ESLint rules
+@types/react@^19                       # TypeScript definitions for React
+@types/react-dom@^19                   # TypeScript definitions for React DOM
+bun-types@^1.3.4                       # TypeScript definitions for Bun runtime
+
+# ==============================================================================
+# RUNTIME REQUIREMENTS
+# ==============================================================================
+# Node.js >= 18.x (or Bun >= 1.x)
+# SQLite 3 (bundled with Node.js/Bun)
+# Operating System: Linux, macOS, or Windows with WSL
+# Memory: Minimum 512MB RAM for development
+# Disk: ~200MB for node_modules + database
+# ==============================================================================
